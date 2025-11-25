@@ -3,12 +3,15 @@ import cors from "cors";
 import dotenv from "dotenv";
 import { connectDB } from "./db.js";
 import authRoutes from "./routes/authRoutes.js";
+import fichaRoutes from "./routes/fichaRoutes.js";
+
 
 dotenv.config();
 connectDB();
 
 const app = express();
 
+app.use("/api/fichas", fichaRoutes);
 app.use(cors());
 app.use(express.json());
 

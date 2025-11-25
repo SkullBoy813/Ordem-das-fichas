@@ -1,4 +1,4 @@
-import { Ficha } from "../models/Ficha";
+import {Ficha} from "../models/Ficha.js";
 
 export const criarFicha = async (req, res) => {
     try {

@@ -11,11 +11,12 @@ connectDB();
 
 const app = express();
 
-app.use("/api/fichas", fichaRoutes);
+
 app.use(cors());
 app.use(express.json());
 
 // rotas
+app.use("/api/fichas", fichaRoutes);
 app.use("/api/auth", authRoutes);
 
 app.get("/", (req, res) => {
